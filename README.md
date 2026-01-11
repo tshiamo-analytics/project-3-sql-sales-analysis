@@ -1,25 +1,25 @@
-# Project 3 – SQL Sales Analysis
+# 📊 Project 3 – SQL Sales Analysis
 
-## Overview
-This project demonstrates hands-on SQL skills using a sales dataset. The analysis focuses on revenue, profitability, regional performance, and customer-level insights.
+## 🔍 Overview
+This project demonstrates hands-on SQL skills through analysis of a sales dataset, focusing on revenue, profitability, customer performance, and regional trends.
 
-## Key SQL Concepts Used
-- SELECT statements
-- Aggregate functions (SUM)
-- GROUP BY and ORDER BY
-- Filtering with WHERE
-- Sorting and limiting results
+## 🛠 Tools Used
+- SQL
+- MySQL Workbench
 
-## Analysis Included
+## 📈 Key Analysis Performed
 - Total sales and total profit
 - Sales and profit by category
-- Sales by region
+- Regional sales performance
 - Top 10 customers by sales
 - Identification of loss-making transactions
 
-## Tools Used
-- MySQL Workbench
-- SQL
+## 💡 SQL Concepts Applied
+- SELECT statements
+- Aggregate functions (SUM)
+- GROUP BY and ORDER BY
+- WHERE filtering
+- Sorting and limiting results
 
-## Files Included
+## 📁 Files Included
 - `project_3_sql_sales_analysis.sql`
